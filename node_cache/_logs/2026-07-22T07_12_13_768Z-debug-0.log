@@ -1,0 +1,16 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\SUN\.npmrc
+5 silly config load:file:D:\WebDesign\node_global\etc\npmrc
+6 verbose title npm config get prefix
+7 verbose argv "--global" "config" "get" "prefix"
+8 verbose logfile logs-max:10 dir:D:\WebDesign\node_cache\_logs\2026-07-22T07_12_13_768Z-
+9 verbose logfile D:\WebDesign\node_cache\_logs\2026-07-22T07_12_13_768Z-debug-0.log
+10 verbose cwd D:\WebDesign
+11 verbose os Windows_NT 10.0.26200
+12 verbose node v24.18.0
+13 verbose npm  v11.16.0
+14 verbose exit 0
+15 info ok

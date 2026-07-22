@@ -1,0 +1,61 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.16.0
+2 info using node@v24.18.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\SUN\.npmrc
+5 silly config load:file:D:\Lucky\etc\npmrc
+6 verbose title npm install C:\Users\SUN\AppData\Local\Temp\lucky-install\thkj-install.739f68d34c0d49b3b4a7ae9027fe5985\thkj-claude-code.tgz
+7 verbose argv "install" "--global" "--prefix" "D:\\Lucky" "--no-audit" "--no-fund" "--loglevel" "silent" "C:\\Users\\SUN\\AppData\\Local\\Temp\\lucky-install\\thkj-install.739f68d34c0d49b3b4a7ae9027fe5985\\thkj-claude-code.tgz"
+8 verbose logfile logs-max:10 dir:D:\WebDesign\node_cache\_logs\2026-07-22T09_03_15_397Z-
+9 verbose logfile D:\WebDesign\node_cache\_logs\2026-07-22T09_03_15_397Z-debug-0.log
+10 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+11 silly logfile start cleaning logs, removing 23 files
+12 silly logfile done cleaning log files
+13 silly idealTree buildDeps
+14 silly fetch manifest @thkj/lucky-code@file:C:/Users/SUN/AppData/Local/Temp/lucky-install/thkj-install.739f68d34c0d49b3b4a7ae9027fe5985/thkj-claude-code.tgz
+15 silly placeDep ROOT @thkj/lucky-code@2.1.99 OK for:  want: file:C:/Users/SUN/AppData/Local/Temp/lucky-install/thkj-install.739f68d34c0d49b3b4a7ae9027fe5985/thkj-claude-code.tgz
+16 silly fetch manifest node-pty@^1.1.0
+17 silly packumentCache full:https://registry.npmjs.org/node-pty cache-miss
+18 http fetch GET 200 https://registry.npmjs.org/node-pty 1113ms (cache miss)
+19 silly packumentCache full:https://registry.npmjs.org/node-pty set size:undefined disposed:false
+20 silly placeDep node_modules/@thkj/lucky-code node-pty@1.1.0 OK for: @thkj/lucky-code@2.1.99 want: ^1.1.0
+21 silly fetch manifest node-addon-api@^7.1.0
+22 silly packumentCache full:https://registry.npmjs.org/node-addon-api cache-miss
+23 http fetch GET 200 https://registry.npmjs.org/node-addon-api 292ms (cache miss)
+24 silly packumentCache full:https://registry.npmjs.org/node-addon-api set size:undefined disposed:false
+25 silly placeDep node_modules/@thkj/lucky-code node-addon-api@7.1.1 OK for: node-pty@1.1.0 want: ^7.1.0
+26 silly reify mark retired [
+26 silly reify   'D:\\Lucky\\node_modules\\@thkj\\lucky-code',
+26 silly reify   'D:\\Lucky\\lucky',
+26 silly reify   'D:\\Lucky\\lucky.cmd',
+26 silly reify   'D:\\Lucky\\lucky.ps1'
+26 silly reify ]
+27 silly reify moves {
+27 silly reify   'D:\\Lucky\\node_modules\\@thkj\\lucky-code': 'D:\\Lucky\\node_modules\\@thkj\\.lucky-code-7KayCuWU',
+27 silly reify   'D:\\Lucky\\lucky': 'D:\\Lucky\\.lucky-xzu3maCL',
+27 silly reify   'D:\\Lucky\\lucky.cmd': 'D:\\Lucky\\.lucky.cmd-wz6urmsl',
+27 silly reify   'D:\\Lucky\\lucky.ps1': 'D:\\Lucky\\.lucky.ps1-asnL6dlR'
+27 silly reify }
+28 http cache @thkj/lucky-code@file:C:/Users/SUN/AppData/Local/Temp/lucky-install/thkj-install.739f68d34c0d49b3b4a7ae9027fe5985/thkj-claude-code.tgz 0ms (cache hit)
+29 http cache node-pty@https://registry.npmjs.org/node-pty/-/node-pty-1.1.0.tgz 0ms (cache hit)
+30 http cache node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz 0ms (cache hit)
+31 silly tarball no local data for node-pty@https://registry.npmjs.org/node-pty/-/node-pty-1.1.0.tgz. Extracting by manifest.
+32 silly tarball no local data for node-addon-api@https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz. Extracting by manifest.
+33 http fetch GET 200 https://registry.npmjs.org/npm 1803ms
+34 http fetch GET 200 https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz 909ms (cache miss)
+35 http fetch GET 200 https://registry.npmjs.org/node-pty/-/node-pty-1.1.0.tgz 59797ms (cache miss)
+36 info run node-pty@1.1.0 install node_modules/@thkj/lucky-code/node_modules/node-pty node scripts/prebuild.js || node-gyp rebuild
+37 info run node-pty@1.1.0 install { code: 0, signal: null }
+38 info run node-pty@1.1.0 postinstall node_modules/@thkj/lucky-code/node_modules/node-pty node scripts/post-install.js
+39 info run node-pty@1.1.0 postinstall { code: 0, signal: null }
+40 verbose cwd D:\WebDesign
+41 verbose os Windows_NT 10.0.26200
+42 verbose node v24.18.0
+43 verbose npm  v11.16.0
+44 notice
+44 notice New [31mmajor[39m version of npm available! [31m11.16.0[39m -> [34m12.0.1[39m
+44 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v12.0.1[39m
+44 notice To update run: [4mnpm install -g npm@12.0.1[24m
+44 notice  { force: true, Symbol(proc-log.meta): true }
+45 verbose exit 0
+46 info ok
